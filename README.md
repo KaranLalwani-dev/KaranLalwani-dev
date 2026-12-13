@@ -4,7 +4,7 @@
   <br />
   <br />
 
-<a href="https://drive.google.com/file/d/1oIO2tC-z-4ev2i6RD3JVtZdIimnjoHca/view?usp=sharing">resume</a>
+<a href="https://drive.google.com/file/d/1Z_cG5Bb1J1wu-T8bfisZYA4qGnYBEGM5/view?usp=sharing">resume</a>
 &nbsp;·&nbsp;
 <a href="https://linkedin.com/in/karan-lalwani-profile">linkedin</a>
 &nbsp;·&nbsp;
