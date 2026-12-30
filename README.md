@@ -17,11 +17,7 @@
 
 <br />
 
-I'm a Computer Science student at Manipal Institute of Technology, Bengaluru, and a Research Executive at the college's ACM Student Chapter.
-
-I'm interested in designing solutions to real problems. An effective solution starts with understanding the problem well and making sure the design addresses its core requirements. Software implementation is how a solution becomes accessible to everyone. Frameworks, algorithms, data structures and machine learning techniques are just tools to implement the designed solution.
-
-currently exploring stable coins market, applications. 
+I'm a Computer Science student at Manipal Institute of Technology, Bengaluru (2024 - 2028) and a Research Executive at the college's ACM Student Chapter. Interested in designing impcatful software solutions to real problems. Open to interships.
 
 ---
 
